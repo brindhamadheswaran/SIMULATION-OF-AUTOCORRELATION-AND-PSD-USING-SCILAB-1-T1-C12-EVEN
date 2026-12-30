@@ -43,3 +43,5 @@ OUTPUT:
 
 RESULT:
 <img width="1600" height="754" alt="image" src="https://github.com/user-attachments/assets/f1ce58eb-a2b9-468e-bb4a-18537c8a0c14" />
+MARKS SPLITUP
+<img width="1600" height="755" alt="WhatsApp Image 2026-12-30 at 2 27 26 PM" src="https://github.com/user-attachments/assets/302d8632-9711-45b2-9d79-d0a77810bae3" />
